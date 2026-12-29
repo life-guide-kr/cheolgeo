@@ -50,6 +50,9 @@ li{list-style:none}
 li b{display:block;font-size:17px}li p{font-size:15px;color:var(--m)}
 .box{background:#f8f3e8;border-left:5px solid var(--g);padding:16px 18px;font-size:15.5px}
 .box b{display:block;font-size:19px;margin-bottom:4px}
+figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:8px}figcaption{font-size:15px;color:var(--m);margin-top:7px}figcaption b{color:var(--k)}
+.ba{display:grid;gap:18px}.works{display:grid;gap:18px}
+.ph{font-size:13.5px;color:var(--m);margin-top:16px}
 footer{padding:24px 22px 100px;font-size:12.5px;color:#5f6c79;background:#f3f5f7}footer a{color:inherit}
 footer p{margin-top:8px}
 .sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 14px;background:rgba(255,255,255,.96);border-top:1px solid var(--l)}
@@ -100,6 +103,19 @@ footer p{margin-top:8px}
     <p class="note">철거 상담 담당자가 전화로 안내해 드려요</p>
   </form>
 
+  <section><h2>이렇게 비워 드려요</h2>
+    <div class="ba">
+      <figure><img src="before.jpg" width="1000" height="749" loading="lazy" alt="사무실 가구와 집기를 철거하는 모습"><figcaption><b>철거 중</b> 가구와 집기, 바닥재를 걷어 내는 모습</figcaption></figure>
+      <figure><img src="after.jpg" width="1000" height="750" loading="lazy" alt="같은 사무실의 철거가 끝나 비워진 모습"><figcaption><b>철거 후</b> 같은 사무실을 비운 모습</figcaption></figure>
+    </div></section>
+
+  <section><h2>철거 현장 모습</h2>
+    <div class="works">
+      <figure><img src="work1.jpg" width="1000" height="667" loading="lazy" alt="소형 굴착기로 상가 내부 벽을 철거하는 현장"><figcaption>내부 벽 철거</figcaption></figure>
+      <figure><img src="work2.jpg" width="1000" height="667" loading="lazy" alt="철거 폐기물을 트럭에 싣는 현장"><figcaption>폐기물 반출</figcaption></figure>
+      <figure><img src="work3.jpg" width="1000" height="667" loading="lazy" alt="크레인 차량으로 건물 외부를 철거하는 현장"><figcaption>크레인을 쓰는 외부 철거</figcaption></figure>
+    </div><p class="ph">사진 제공: 무촌철거 · 현장마다 작업 범위와 결과는 달라요.</p></section>
+
   <section><h2>신청하면 이렇게 진행돼요</h2>
     <ul class="step">
       <li><span class="n">1</span><div><b>전화 상담</b><p>업종, 평수, 희망 날짜를 확인해요.</p></div></li>
@@ -126,7 +142,7 @@ footer p{margin-top:8px}
 <div class="modal" id="doneModal" role="dialog" aria-modal="true"><div><h3>상담 신청이 완료됐어요</h3><p>담당자가 전화로 연락드려요.<br>모르는 번호라도 꼭 받아 주세요.</p><button class="btn" id="doneBtn" type="button">확인</button></div></div>
 <script>
 /* ===== 설정: Apps Script 웹앱 주소 ===== */
-var ENDPOINT = '';
+var ENDPOINT = 'https://script.google.com/macros/s/AKfycbymU2Bag9U-OV0t1fJ8RvR2NPeILi-EkowDr_wrSyQXuLShu1z1gZjo0Mrq_NYVmAjy/exec';
 
 (function(){
   var form=document.getElementById('applyForm'),btn=document.getElementById('submitBtn'),tel=document.getElementById('f-tel'),
